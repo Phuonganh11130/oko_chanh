@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OKO CHANH THIẾT KẾ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"></div>
+
+<div class="pills">
+  <span class="pill"><i class="ico">&#9906;</i>Nhập mã khác</span>
+  <span class="pill"><i class="dot"></i>Giờ chuẩn</span>
+</div>
+
+<div class="ghost"></div>
+
+<main class="card">
+  <h1 class="brand">OKO CHANH</h1>
+  <h2 class="tag"><span>THIẾT KẾ</span></h2>
+
+  <div class="time">
+    <span class="num" id="hh"></span>
+    <span class="colon">:</span>
+    <span class="num" id="mm"></span>
+    <span class="sec" id="ss"></span>
+  </div>
+
+  <div class="weekday" id="weekday"></div>
+  <div class="date" id="date"></div>
+
+  <div class="divider"></div>
+
+  <div class="foot">
+    <div class="analog">
+      <i class="t t12"></i><i class="t t3"></i><i class="t t6"></i><i class="t t9"></i>
+      <i class="t m1"></i><i class="t m2"></i><i class="t m4"></i><i class="t m5"></i>
+      <i class="t m7"></i><i class="t m8"></i><i class="t m10"></i><i class="t m11"></i>
+      <div class="hand h-hour" id="hHour"></div>
+      <div class="hand h-min" id="hMin"></div>
+      <div class="hand h-sec" id="hSec"></div>
+      <div class="pin"></div>
+    </div>
+    <span class="zone" id="zone">GMT+7 · Giờ Việt Nam</span>
+  </div>
+</main>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
